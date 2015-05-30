@@ -1,7 +1,7 @@
 #Extension Status Getter
 Get the status of any loaded extension.
 
-[To directory in repository](https://github.com/Znapi/scratchx/tree/gh-pages/extension-status-getter).
+[ScratchX link](http://scratchx.org/?url=http://znapi.github.io/scratchx/extension-status-getter/main.min.js#scratch) // [Source code](https://github.com/Znapi/scratchx/tree/gh-pages/extension-status-getter)
 
 ###Blocks
 ---
