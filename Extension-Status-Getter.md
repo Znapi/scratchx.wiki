@@ -1,4 +1,4 @@
-#Extension Status Getter
+#[Extension Status Getter](https://github.com/Znapi/scratchx/tree/gh-pages/extension-status-getter)
 Get the status of any loaded extension.
 
 ###Blocks
