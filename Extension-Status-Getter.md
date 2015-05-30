@@ -1,7 +1,7 @@
 #Extension Status Getter
 Get the status of any loaded extension.
 
-#Blocks
+###Blocks
 ***
 * ![(status code of extension %s)](http://znapi.github.io/scratchx/extension-status-getter/images/status-code-of-extension.png)
 
