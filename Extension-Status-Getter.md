@@ -1,7 +1,7 @@
 #**Extension Status Getter**
 Get the status of any loaded extension.
 
-[Example project](http://znapi.githublio/scratchx/extension-status-getter/examples/project.sbx) // [ScratchX link](http://scratchx.org/?url=http://znapi.github.io/scratchx/extension-status-getter/main.min.js#scratch) // [Source code](https://github.com/Znapi/scratchx/tree/gh-pages/extension-status-getter)
+[Example project](http://scratchx.org/?url=http://znapi.github.io/scratchx/extension-status-getter/examples/project.sbx) // [ScratchX link](http://scratchx.org/?url=http://znapi.github.io/scratchx/extension-status-getter/main.min.js#scratch) // [Source code](https://github.com/Znapi/scratchx/tree/gh-pages/extension-status-getter)
 
 ###Blocks
 ***
