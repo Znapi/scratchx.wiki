@@ -1,7 +1,7 @@
 #Scratch Extensions
 This repository hosts my Scratch extensions. Because of the lack of documentation for non-devs, and because the dev docs have outdated images, I wrote this to help non-devs use extensions, until the ST releases better docs.  
 [Developer Documentation](https://github.com/LLK/scratchx/wiki)  
-[A list of Znapi's extensions](https://github.com/Znapi/scratchx/wiki/List-of-Znapi's-Extensions)
+[Find extensions here](https://github.com/Znapi/scratchx/wiki/List-of-Znapi's-Extensions)
 
 These extensions are considered 'experimental', and can only be used on the [ScratchX](http://scratchx.org/) platform. Projects made in the ScratchX editor have a .sbx file extension rather than .sb2. SBK projects are not compatible with the normal Scratch 2 editor.
 ###Using Extensions
