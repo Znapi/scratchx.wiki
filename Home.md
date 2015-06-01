@@ -13,4 +13,4 @@ Use the panel in the middle that says "Open an Extension URL" to load extensions
 ![Visual of pasting in extension url](http://znapi.github.io/scratchx/loading-extension.png)  
 Then click "Open", and, if the url is correct, the extension will load and new grey blocks will appear in the block palette.  
   
-The URL to load my extensions are provided on their wiki pages.
+The URLs to load my extensions are provided on their wiki pages.
