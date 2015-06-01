@@ -1,6 +1,6 @@
 #**Extension Status Getter**
-Get the status of any loaded extension.
-
+Get the status of any loaded extension.  
+Load it using this URL: <http://znapi.github.io/scratchx/extension-status-getter/main.min.js>  
 [Example project](http://scratchx.org/?url=http://znapi.github.io/scratchx/extension-status-getter/examples/project.sbx) // [ScratchX link](http://scratchx.org/?url=http://znapi.github.io/scratchx/extension-status-getter/main.min.js#scratch) // [Source code](https://github.com/Znapi/scratchx/tree/gh-pages/extension-status-getter)
 
 ###Blocks
