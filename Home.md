@@ -14,7 +14,3 @@ Use the panel in the middle that says "Open an Extension URL" to load extensions
 Then click "Open", and, if the url is correct, the extension will load and new grey blocks will appear in the block palette.  
   
 The URL to load my extensions are provided on their wiki pages.
-***
-###List of Znapi's completed extensions
-***
-* [Extension Status Getter](https://github.com/Znapi/scratchx/wiki/Extension-Status-Getter) - Get the status code and message of any extension loaded extension
