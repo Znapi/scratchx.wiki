@@ -5,10 +5,11 @@ Load it using this URL: <http://znapi.github.io/scratchx/extension-status-getter
 
 ###Blocks
 ***
-* ![(status code of extension )](http://znapi.github.io/scratchx/extension-status-getter/images/status-code-of-extension.png)
+* ![(status code of extension %s)](http://znapi.github.io/scratchx/extension-status-getter/images/status-code-of-extension.png)
 
-    Gets the status code of the extension with the given case-sensitive name. Reports 0 if the extension is not loaded/registered.
+    Gets the status code of the extension with the given case-sensitive extension name. Reports 0 if no loaded extension matches the extension name.
+
 ***
 * ![(status code of extension %s)](http://znapi.github.io/scratchx/extension-status-getter/images/status-message-of-extension.png)
 
-    Gets the status message of the extension with the given case-sensitive name. Reports 0 if the extension is not loaded/registered.
+    Gets the status message of the extension with the given case-sensitive extension name. Reports "Not Loaded" if no loaded extension matches the extension name.
