@@ -1,5 +1,5 @@
 ###Find Extensions
-**[Unofficial Extensions Directory](http://thepuzzlegame.github.io/)** - Find all kinds of extensions made by developers other than Znapi.
+**[Unofficial Extensions Directory](http://thepuzzlegame.github.io/)** - Browse and search all kinds of extensions.
 ###Use Extensions
 See how to use Scratch extensions [here](https://github.com/Znapi/scratchx/wiki).
 #**Znapi's Scratch Extensions**
