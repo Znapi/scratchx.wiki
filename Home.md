@@ -8,7 +8,7 @@ Most Scratch Extensions are considered 'experimental', and can only be used on t
 Extensions are loaded into an SBX project in the 'More Blocks' category in the block palette. Click the button labeled 'Load Experimental Extension'.  
 ![Visual of 'Load Experimental Extension'](https://cdn.rawgit.com/Zaerospi/scratchx/additional-wiki-content/load-extension-button.png)  
 A prompt will open up filling the entire page, with three panels lined up in the middle.
-![Visual of Prompt](https://cdn.rawgit.com/Zaerospi/scratchx/additional-wiki-content/load-extension-prompt.png)
+![Visual of Prompt](https://raw.githubusercontent.com/Zaerospi/scratchx/additional-wiki-content/load-extension-prompt.png)
 Use the panel in the middle that says "Open an Extension URL" to load extensions. In the text box, paste in the URL to the extension file you want to load.  
 ![Visual of pasting in extension url](https://cdn.rawgit.com/Zaerospi/scratchx/additional-wiki-content/loading-extension.png)  
 Then click "Open", and, if the URL is correct, the extension will load and new grey blocks will appear in the block palette.  
