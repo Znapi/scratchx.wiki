@@ -10,6 +10,6 @@ Load it using this URL: <http://zaerospi.github.io/scratchx/extension-status-get
     Gets the status code of the extension with the given case-sensitive extension name. Reports 0 if no loaded extension matches the extension name.
 
 ***
-* ![(status code of extension %s)](https://cdn.rawgit.com/Zaerospi/scratchx/additional-wiki-content/extension-status-getter/status-message-of-extension.png)
+* ![(status message of extension %s)](https://cdn.rawgit.com/Zaerospi/scratchx/additional-wiki-content/extension-status-getter/status-message-of-extension.png)
 
     Gets the status message of the extension with the given case-sensitive extension name. Reports "Not Loaded" if no loaded extension matches the extension name.
