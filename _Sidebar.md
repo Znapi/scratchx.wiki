@@ -1,2 +1,2 @@
 **My Extensions**
-* [Extension Status Getter](https://github.com/Zaerospi/scratchx/wiki/Extension-Status-Getter)
+* [Extension Status Getter](https://github.com/Znapi/scratchx/wiki/Extension-Status-Getter)
