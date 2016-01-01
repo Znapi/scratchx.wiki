@@ -6,4 +6,4 @@ See how to use Scratch extensions [here](https://github.com/Znapi/scratchx/wiki)
 This is a list of my Scratch extensions that are ready for use.
 ***
 * [Extension Status Getter](https://github.com/Znapi/scratchx/wiki/Extension-Status-Getter) - Get the status code and message of any extension loaded extension.
-* [Simple File I/O](https://github.com/Znapi/scratchx/wiki/Simple-File-I-O) - Read, write, and create text files.
+* [File I/O](http://znapi.github.io/scratchx-file-io/) - Read, write, and create text files.
